@@ -1,0 +1,19 @@
+[project]
+name = "bouncing-ball-demo"
+version = "0.1.0"
+description = "A small Pygame simulation for demonstrating uv, Ruff, and ty."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pygame>=2.6.1",
+]
+
+[project.scripts]
+bouncing-ball = "bouncing_ball.main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/bouncing_ball"]
